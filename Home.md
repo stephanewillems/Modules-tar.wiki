@@ -34,3 +34,12 @@
         `echo "Downloaded: $file_name"`
     `fi`
 `done < tarball-urls.txt`
+
+
+
+
+
+# UPDATE BASH
+nano ~/.bashrc
+export PATH=paththonodefolder:$PATH
+source ~/.bashrc
